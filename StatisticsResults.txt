@@ -1,0 +1,12 @@
+Resultados de Estadística
+------------------------
+Valores válidos: 10
+Inválidos omitidos: 1
+
+Mean: 23.330000000000002
+Median: 15.0
+Mode: 5.0
+Variance: 845.6201000000001
+Standard deviation: 29.079547795658723
+
+Elapsed time (seconds): 0.000285

@@ -1,0 +1,19 @@
+Word Count Results
+------------------
+Distinct words: 12
+
+Word	Count
+mundo	3
+hola	2
+prueba	2
+2	1
+4	1
+actividad	1
+de	1
+ejercicio	1
+es	1
+esto	1
+programación	1
+una	1
+
+Elapsed time (seconds): 0.000167

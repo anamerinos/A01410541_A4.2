@@ -1,0 +1,16 @@
+Conversion Results
+------------------
+Valid items: 8
+Invalid items skipped: 3
+
+Number	Binary	Hex
+10	1010	A
+20	10100	14
+30	11110	1E
+40	101000	28
+5	101	5
+5	101	5
+100	1100100	64
+-8	-1000	-8
+
+Elapsed time (seconds): 0.000205
